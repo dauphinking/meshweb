@@ -1,6 +1,147 @@
 import type { BlogPostText } from "../blog"
 
 export const frPosts: Record<string, BlogPostText> = {
+  "when-to-replace-vibrating-screen-panels-cost-per-tonne": {
+    title: "Quand remplacer les panneaux de criblage d'un crible vibrant : signes d'usure et coût à la tonne",
+    readTime: "7 min de lecture",
+    description:
+      "Comment savoir quand les panneaux d'un crible vibrant doivent être remplacés : les signes d'usure à contrôler, comment définir une règle de remplacement fondée sur la spécification de votre produit, et comment comparer les médias de criblage au coût par tonne criblée plutôt qu'au prix par panneau.",
+    keywords: [
+      "remplacement panneaux de crible vibrant",
+      "usure panneaux de criblage",
+      "coût à la tonne criblée",
+      "durée de vie média de criblage",
+      "remplacement toile de criblage",
+    ],
+    content: `
+<p>Changer les panneaux de criblage trop tard vous coûte en qualité de produit et en arrêts non planifiés. Les changer trop tôt revient à gaspiller de la durée de vie utile. La réponse pratique n'est ni une date fixe au calendrier ni une estimation au jugé, mais une règle simple fondée sur l'effet des panneaux usés sur votre produit, appuyée par un suivi du coût à la tonne. Ce guide présente les points à contrôler, la manière de définir cette règle et celle de comparer équitablement les médias de criblage.</p>
+
+<h2>Signes d'usure à contrôler à chaque arrêt</h2>
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <thead>
+    <tr style="background:#f1f5f9">
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Ce que vous observez</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Ce que cela signifie généralement</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Que faire</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Ouvertures plus larges que leur dimension d'origine</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Usure par abrasion ; de la matière surdimensionnée passe désormais à travers</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Mesurer les ouvertures ; remplacer lorsqu'elles dépassent votre tolérance</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Fils amincis, cassés ou manquants</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Fatigue du fil ou dommages d'impact sur les toiles tissées ou soudées</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Remplacer la section ; vérifier la tension et les appuis</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Fissures, déchirures ou zones amincies dans le caoutchouc ou le polyuréthane</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Impact ou usure dans la zone d'alimentation, ou dureté inadaptée à l'application</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Remplacer le panneau ; revoir le choix du matériau pour cette zone</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Panneaux desserrés, soulevés ou qui fuient en bordure</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Fixation usée, châssis endommagé ou mauvais ajustement</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Remettre en état le système de fixation et le châssis ; voir <a href="solving-polyurethane-screen-edge-leakage">résoudre les fuites en bordure des panneaux de criblage en polyuréthane</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Nombreuses ouvertures bouchées ou obstruées</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Aveuglement dû à l'humidité ou à des particules proches de la maille</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Nettoyer et vérifier la forme des ouvertures ; voir <a href="common-causes-of-screen-mesh-clogging">causes courantes du colmatage des toiles de criblage</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Usure inégale, plus marquée côté alimentation</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Impact et répartition de la matière dans la zone d'alimentation</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Remplacer d'abord les panneaux côté alimentation ; envisager à cet endroit un matériau plus résistant aux impacts</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Définir une règle de remplacement fondée sur votre produit</h2>
+<p>Le déclencheur le plus fiable est la spécification du produit, et non le calendrier :</p>
+<ul>
+  <li><strong>Refus dans le produit.</strong> Si la fraction de refus dans le produit criblé dépasse la limite admise, les ouvertures se sont probablement élargies par usure. Contrôlez régulièrement le produit par analyse granulométrique.</li>
+  <li><strong>Mesure des ouvertures.</strong> Mesurez quelques ouvertures au calibre, côté alimentation et côté décharge. Remplacez lorsque la moyenne dépasse la tolérance que vous avez fixée, par exemple la plus grande dimension autorisée par votre spécification.</li>
+  <li><strong>Débit et efficacité.</strong> Une baisse régulière du débit ou de l'efficacité de criblage, sans changement d'alimentation, indique souvent un aveuglement ou une perte de surface libre.</li>
+</ul>
+<p>Consignez la règle par écrit, par exemple : « remplacer le tablier lorsque les ouvertures mesurées dépassent la tolérance fixée ou lorsque le refus dépasse la limite sur deux contrôles consécutifs ». Une règle écrite met fin à la discussion sur la question de savoir si les panneaux ont « encore un peu de vie devant eux ».</p>
+
+<h2>Calculer le coût à la tonne criblée</h2>
+<p>Le prix d'un panneau n'est pas le coût du criblage. Ce qui compte, c'est ce que chaque tonne vous coûte sur toute la durée de vie du panneau :</p>
+<p><strong>Coût à la tonne = (coût du panneau + main-d'œuvre du changement + coût de l'arrêt) ÷ tonnes criblées avant remplacement</strong></p>
+<p>Les chiffres ci-dessous sont purement illustratifs, en unités monétaires arbitraires, afin de montrer le fonctionnement de la comparaison. Utilisez vos propres données.</p>
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <thead>
+    <tr style="background:#f1f5f9">
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0"></th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Panneau A (moins cher)</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Panneau B (plus cher)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Coût du panneau</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">1 000</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">1 600</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Main-d'œuvre et arrêt par changement</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">500</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">500</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Tonnes criblées avant remplacement</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">200 000</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">400 000</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Coût pour 1 000 tonnes</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>7,5</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>5,3</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p>Dans cet exemple, le panneau le plus cher est le moyen le moins coûteux de cribler, car il dure deux fois plus longtemps et divise par deux le nombre de changements. L'inverse peut aussi se produire, d'où la nécessité de tenir vos propres relevés.</p>
+
+<h2>Tenir un registre simple des panneaux</h2>
+<p>Un petit relevé pour chaque tablier suffit pour effectuer la comparaison ci-dessus avec des chiffres réels :</p>
+<ul>
+  <li>Date de pose, tablier et position, type de panneau et ouverture</li>
+  <li>Heures de fonctionnement ou tonnes criblées au moment du remplacement</li>
+  <li>Mode de défaillance : ouvertures usées, fil cassé, fissuration, fuite en bordure ou aveuglement</li>
+  <li>Temps de main-d'œuvre et durée d'arrêt pour le changement</li>
+</ul>
+<p>Après quelques changements, le registre montre quel matériau tient le mieux à quelle position. Il montre aussi si un changement de matériau, d'ouverture ou de fixation serait rentable. Consultez <a href="rubber-vs-polyurethane-screen-panels">panneaux de criblage en caoutchouc ou en polyuréthane</a> et le <a href="quarry-screen-mesh-aggregate-screen-media-guide">guide de la toile de criblage de carrière et du média de criblage pour granulats</a> pour choisir les options à tester.</p>
+
+<h2>Planifier les changements plutôt que les subir</h2>
+<ul>
+  <li><strong>Gardez des panneaux de rechange</strong> pour les positions qui s'usent le plus vite, afin qu'une défaillance n'arrête pas l'installation pendant l'attente d'une livraison.</li>
+  <li><strong>Remplacez par zone.</strong> Avec des panneaux modulaires, changez les panneaux usés côté alimentation sans remplacer tout le tablier.</li>
+  <li><strong>Changez lors des arrêts planifiés</strong> lorsque les ouvertures approchent de la limite, plutôt que d'attendre un arrêt imprévu.</li>
+  <li><strong>Contrôlez aussi la machine.</strong> Des appuis et des châssis usés raccourcissent la durée de vie de tout panneau neuf ; voir <a href="vibrating-screen-performance-and-screen-mesh">comment le réglage d'un crible vibrant influe sur les performances de criblage</a>.</li>
+</ul>
+
+<h2>Liste de contrôle pour le remplacement</h2>
+<ol>
+  <li>Inspecter chaque tablier à chaque arrêt, en commençant par le côté alimentation.</li>
+  <li>Mesurer les ouvertures et contrôler le refus dans le produit.</li>
+  <li>Remplacer selon votre règle écrite, et non par habitude.</li>
+  <li>Consigner la durée de vie, le mode de défaillance et le coût de chaque changement.</li>
+  <li>Comparer les options au coût à la tonne criblée.</li>
+</ol>
+
+<h2>Ce qu'il faut nous transmettre pour obtenir une recommandation</h2>
+<ul>
+  <li>Marque et modèle du crible, dimensions des tabliers et système de fixation</li>
+  <li>Type de matière, granulométrie d'alimentation et débit</li>
+  <li>Type de panneau actuel, ouverture et durée de vie, et mode de défaillance des panneaux</li>
+  <li>Photos des panneaux usés, si possible</li>
+</ul>
+<p>Nous fabriquons sur mesure des panneaux de criblage en toile métallique tissée, en fil soudé, en caoutchouc et en polyuréthane, adaptés à tout crible vibrant, avec des délais de 7 à 15 jours ouvrés. Contactez notre équipe d'ingénierie à contact.contact@screenmesh.org pour obtenir une recommandation et un devis.</p>
+    `.trim(),
+  },
   "quarry-screen-mesh-aggregate-screen-media-guide": {
     title: "Toile de criblage pour carrière et média de criblage pour granulats : choisir le bon média pour chaque tablier",
     readTime: "8 min de lecture",

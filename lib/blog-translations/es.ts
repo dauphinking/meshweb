@@ -1,6 +1,147 @@
 import type { BlogPostText } from "../blog"
 
 export const esPosts: Record<string, BlogPostText> = {
+  "when-to-replace-vibrating-screen-panels-cost-per-tonne": {
+    title: "Cuándo reemplazar los paneles de una zaranda vibratoria: señales de desgaste y costo por tonelada",
+    readTime: "7 min de lectura",
+    description:
+      "Cómo saber cuándo hay que reemplazar los paneles de una zaranda vibratoria: las señales de desgaste que debe inspeccionar, cómo fijar una regla de reemplazo basada en la especificación de su producto y cómo comparar los medios de cribado por costo por tonelada cribada en lugar de precio por panel.",
+    keywords: [
+      "cuándo reemplazar paneles de zaranda vibratoria",
+      "desgaste de paneles de zaranda",
+      "costo por tonelada cribada",
+      "vida útil de los medios de cribado",
+      "reemplazo de paneles de cribado",
+    ],
+    content: `
+<p>Cambiar los paneles de la zaranda demasiado tarde le cuesta calidad de producto y paradas no programadas. Cambiarlos demasiado pronto desperdicia vida útil aprovechable. La respuesta práctica no es una fecha fija en el calendario ni una corazonada, sino una regla sencilla basada en lo que los paneles desgastados le hacen a su producto, respaldada por un registro del costo por tonelada. Esta guía muestra qué inspeccionar, cómo fijar la regla y cómo comparar los medios de cribado de forma justa.</p>
+
+<h2>Señales de desgaste que debe inspeccionar en cada parada</h2>
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <thead>
+    <tr style="background:#f1f5f9">
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Lo que observa</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Lo que suele significar</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Qué hacer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Aberturas más anchas que su tamaño original</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Desgaste abrasivo; ahora pasa material sobredimensionado</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Mida las aberturas; reemplace cuando superen su tolerancia</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Alambres adelgazados, rotos o faltantes</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Fatiga del alambre o daño por impacto en mallas tejidas o soldadas</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Reemplace la sección; revise la tensión y los apoyos</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Grietas, desgarros o zonas delgadas en el caucho o el poliuretano</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Impacto o desgaste en la zona de alimentación, o una dureza inadecuada para el servicio</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Reemplace el panel; revise la elección del material para esa zona</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Paneles sueltos, levantados o con fuga por los bordes</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Fijación desgastada, bastidor dañado o mal ajuste</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Corrija el sistema de fijación y el bastidor; consulte <a href="solving-polyurethane-screen-edge-leakage">cómo resolver las fugas por el borde en paneles de poliuretano</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Muchas aberturas bloqueadas o con partículas atascadas</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Cegado por humedad o por material de tamaño cercano a la abertura</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Limpie y revise la forma de la abertura; consulte las <a href="common-causes-of-screen-mesh-clogging">causas comunes de obstrucción de la malla</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Desgaste desigual, peor en el extremo de alimentación</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Impacto y distribución del material en la zona de alimentación</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Reemplace primero los paneles del extremo de alimentación; considere allí un material más resistente al impacto</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Fije una regla de reemplazo basada en su producto</h2>
+<p>El criterio más confiable es la especificación del producto, no el calendario:</p>
+<ul>
+  <li><strong>Sobretamaño en el producto.</strong> Si la fracción de sobretamaño en el producto cribado supera el límite permitido, probablemente las aberturas se han desgastado y ensanchado. Verifique el producto con regularidad mediante un análisis granulométrico por tamizado.</li>
+  <li><strong>Medición de las aberturas.</strong> Mida algunas aberturas con un calibre en el extremo de alimentación y en el extremo de descarga. Reemplace cuando el promedio supere la tolerancia que haya fijado, por ejemplo, el mayor tamaño que permite su especificación.</li>
+  <li><strong>Capacidad y eficiencia.</strong> Una caída sostenida de la capacidad o de la eficiencia de cribado, sin cambios en la alimentación, suele indicar cegado o pérdida de área abierta.</li>
+</ul>
+<p>Deje la regla por escrito, por ejemplo: "reemplazar la cubierta cuando las aberturas medidas superen la tolerancia fijada o cuando el sobretamaño supere el límite en dos ensayos consecutivos". Una regla escrita evita la discusión sobre si los paneles todavía "aguantan un poco más".</p>
+
+<h2>Calcule el costo por tonelada cribada</h2>
+<p>El precio de un panel no es el costo de cribar. Lo que importa es cuánto le cuesta cada tonelada a lo largo de toda la vida útil del panel:</p>
+<p><strong>Costo por tonelada = (costo del panel + mano de obra del cambio + costo de la parada) ÷ toneladas cribadas antes del reemplazo</strong></p>
+<p>Las cifras siguientes son puramente ilustrativas, en unidades monetarias arbitrarias, para mostrar cómo funciona la comparación. Use sus propios números.</p>
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <thead>
+    <tr style="background:#f1f5f9">
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0"></th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Panel A (más barato)</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Panel B (más caro)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Costo del panel</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">1000</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">1600</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Mano de obra y parada por cada cambio</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">500</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">500</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Toneladas cribadas antes del reemplazo</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">200 000</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">400 000</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Costo por cada 1000 toneladas</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>7,5</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>5,3</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p>En este ejemplo, el panel más caro resulta la forma más económica de cribar, porque dura el doble y reduce a la mitad la cantidad de cambios. También puede ocurrir lo contrario, y por eso necesita sus propios registros.</p>
+
+<h2>Lleve un registro sencillo de paneles</h2>
+<p>Un pequeño registro por cada cubierta basta para hacer la comparación anterior con datos reales:</p>
+<ul>
+  <li>Fecha de instalación, cubierta y posición, tipo de panel y abertura</li>
+  <li>Horas de operación o toneladas cribadas al momento del reemplazo</li>
+  <li>Cómo falló: aberturas desgastadas, alambre roto, agrietamiento, fuga por los bordes o cegado</li>
+  <li>Tiempo de mano de obra y de parada para el cambio</li>
+</ul>
+<p>Tras unos pocos cambios, el registro muestra qué material dura más en cada posición. También indica si un cambio de material, de abertura o de sistema de fijación se justificaría. Consulte <a href="rubber-vs-polyurethane-screen-panels">paneles de caucho vs. poliuretano para zarandas</a> y la <a href="quarry-screen-mesh-aggregate-screen-media-guide">guía de malla para zarandas de cantera y medios de cribado para áridos</a> para elegir las opciones que conviene probar.</p>
+
+<h2>Planifique los cambios en lugar de reaccionar</h2>
+<ul>
+  <li><strong>Mantenga paneles de repuesto</strong> para las posiciones que más rápido se desgastan, de modo que una falla no detenga la planta mientras espera la entrega.</li>
+  <li><strong>Reemplace por zonas.</strong> Con paneles modulares, cambie los paneles desgastados del extremo de alimentación sin reemplazar toda la cubierta.</li>
+  <li><strong>Cambie en las paradas programadas</strong> cuando las aberturas estén cerca del límite, en lugar de esperar una parada imprevista.</li>
+  <li><strong>Revise también la máquina.</strong> Los apoyos y bastidores desgastados acortan la vida útil de cualquier panel nuevo; consulte <a href="vibrating-screen-performance-and-screen-mesh">cómo influye la configuración de la zaranda vibratoria en el rendimiento del cribado</a>.</li>
+</ul>
+
+<h2>Lista de verificación para el reemplazo</h2>
+<ol>
+  <li>Inspeccione cada cubierta en cada parada, empezando por el extremo de alimentación.</li>
+  <li>Mida las aberturas y verifique el sobretamaño en el producto.</li>
+  <li>Reemplace según su regla escrita, no por costumbre.</li>
+  <li>Registre la vida útil, el modo de falla y el costo de cada cambio.</li>
+  <li>Compare las opciones por costo por tonelada cribada.</li>
+</ol>
+
+<h2>Qué enviarnos para una recomendación</h2>
+<ul>
+  <li>Marca y modelo de la zaranda, dimensiones de la cubierta y sistema de fijación</li>
+  <li>Tipo de material, tamaño de alimentación y capacidad de procesamiento</li>
+  <li>Tipo de panel actual, abertura y vida útil, y cómo fallan los paneles</li>
+  <li>Fotos de los paneles desgastados, si es posible</li>
+</ul>
+<p>Fabricamos paneles de cribado a medida en malla de alambre tejido, alambre soldado, caucho y poliuretano para cualquier zaranda vibratoria, con plazos de entrega de 7–15 días hábiles. Comuníquese con nuestro equipo de ingeniería en contact.contact@screenmesh.org para recibir una recomendación y una cotización.</p>
+    `.trim(),
+  },
   "quarry-screen-mesh-aggregate-screen-media-guide": {
     title: "Malla para zarandas de cantera y medios de cribado para áridos: cómo elegir el medio adecuado para cada cubierta",
     readTime: "8 min de lectura",
