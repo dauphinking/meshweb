@@ -25,6 +25,149 @@ export function localizePost(post: BlogPost, lang: string): BlogPost {
 
 const basePosts: BlogPost[] = [
   {
+    slug: "when-to-replace-vibrating-screen-panels-cost-per-tonne",
+    title: "When to Replace Vibrating Screen Panels: Wear Signs and Cost per Tonne",
+    date: "2026-12-07",
+    readTime: "7 min read",
+    description:
+      "How to tell when vibrating screen panels need replacing: the wear signs to inspect, how to set a replacement rule based on your product specification, and how to compare screen media by cost per tonne screened instead of price per panel.",
+    keywords: [
+      "replace vibrating screen panels",
+      "screen panel wear",
+      "cost per tonne screened",
+      "screen media service life",
+      "screen panel replacement",
+    ],
+    content: `
+<p>Changing screen panels too late costs you product quality and unplanned downtime. Changing them too early throws away useful life. The practical answer is neither a fixed calendar date nor a guess, but a simple rule based on what the worn panels do to your product, backed by a record of cost per tonne. This guide shows what to inspect, how to set the rule, and how to compare screen media fairly.</p>
+
+<h2>Wear Signs to Inspect at Every Shutdown</h2>
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <thead>
+    <tr style="background:#f1f5f9">
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">What you see</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">What it usually means</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">What to do</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Apertures wider than their original size</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Abrasive wear; oversize material is now passing through</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Measure the apertures; replace when they exceed your tolerance</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Thin, broken or missing wires</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Wire fatigue or impact damage on woven or welded screens</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Replace the section; check tension and supports</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Cracks, tears or thin spots in rubber or polyurethane</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Impact or wear in the feed zone, or the wrong hardness for the duty</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Replace the panel; review the material choice for that zone</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Panels loose, lifting or leaking at the edges</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Worn fixing, damaged frame or poor fit</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Fix the fixing system and the frame; see <a href="solving-polyurethane-screen-edge-leakage">solving polyurethane screen edge leakage</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Many blocked or pegged apertures</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Blinding from moisture or near-size material</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Clean and check the aperture shape; see <a href="common-causes-of-screen-mesh-clogging">common causes of screen mesh clogging</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Uneven wear, worst at the feed end</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Impact and material distribution at the feed zone</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">Replace the feed-end panels first; consider a more impact-resistant material there</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Set a Replacement Rule Based on Your Product</h2>
+<p>The most reliable trigger is the product specification, not the calendar:</p>
+<ul>
+  <li><strong>Oversize in the product.</strong> If the oversize fraction in the screened product rises above your allowed limit, the apertures have probably worn open. Test the product regularly with a sieve analysis.</li>
+  <li><strong>Aperture measurement.</strong> Measure a few apertures with a gauge at the feed end and the discharge end. Replace when the average passes the tolerance you set, for example the largest size your specification allows.</li>
+  <li><strong>Throughput and efficiency.</strong> A steady fall in throughput or screening efficiency, with no change in feed, often points to blinding or loss of open area.</li>
+</ul>
+<p>Write the rule down, for example "replace the deck when measured apertures exceed the set tolerance or when oversize exceeds the limit on two consecutive tests." A written rule stops the argument about whether the panels have "a bit more life in them".</p>
+
+<h2>Calculate Cost per Tonne Screened</h2>
+<p>The price of a panel is not the cost of screening. What matters is what each tonne costs you over the full life of the panel:</p>
+<p><strong>Cost per tonne = (panel cost + labour for the change + cost of the downtime) ÷ tonnes screened before replacement</strong></p>
+<p>The figures below are purely illustrative, in arbitrary currency units, to show how the comparison works. Use your own numbers.</p>
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <thead>
+    <tr style="background:#f1f5f9">
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0"></th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Panel A (cheaper)</th>
+      <th style="padding:10px;text-align:left;border:1px solid #e2e8f0">Panel B (dearer)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Panel cost</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">1,000</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">1,600</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Labour and downtime per change</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">500</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">500</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0">Tonnes screened before replacement</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">200,000</td>
+      <td style="padding:10px;border:1px solid #e2e8f0">400,000</td>
+    </tr>
+    <tr>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>Cost per 1,000 tonnes</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>7.5</strong></td>
+      <td style="padding:10px;border:1px solid #e2e8f0"><strong>5.3</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p>In this example the dearer panel is the cheaper way to screen, because it lasts twice as long and halves the number of changes. The reverse can also be true, which is why you need your own records.</p>
+
+<h2>Keep a Simple Panel Log</h2>
+<p>A small record for each deck is enough to make the comparison above with real numbers:</p>
+<ul>
+  <li>Date installed, deck and position, panel type and aperture</li>
+  <li>Running hours or tonnes screened at replacement</li>
+  <li>How it failed: worn apertures, broken wire, cracking, edge leakage or blinding</li>
+  <li>Labour time and downtime for the change</li>
+</ul>
+<p>After a few changes the log shows which material lasts in which position. It also shows whether a change to the material, aperture or fixing would pay back. See <a href="rubber-vs-polyurethane-screen-panels">rubber vs polyurethane screen panels</a> and the <a href="quarry-screen-mesh-aggregate-screen-media-guide">quarry screen mesh and aggregate screen media guide</a> for choosing the options to test.</p>
+
+<h2>Plan Changes Instead of Reacting</h2>
+<ul>
+  <li><strong>Hold spare panels</strong> for the positions that wear fastest, so a failure does not stop the plant while you wait for delivery.</li>
+  <li><strong>Replace by zone.</strong> With modular panels, change the worn feed-end panels without replacing the whole deck.</li>
+  <li><strong>Change at planned shutdowns</strong> when the apertures are close to the limit, instead of waiting for an unplanned stop.</li>
+  <li><strong>Check the machine too.</strong> Worn supports and frames shorten the life of any new panel; see <a href="vibrating-screen-performance-and-screen-mesh">how vibrating screen set-up affects screening performance</a>.</li>
+</ul>
+
+<h2>Replacement Checklist</h2>
+<ol>
+  <li>Inspect every deck at each shutdown, feed end first.</li>
+  <li>Measure apertures and test the product for oversize.</li>
+  <li>Replace by your written rule, not by habit.</li>
+  <li>Record the life, the failure mode and the cost of each change.</li>
+  <li>Compare options by cost per tonne screened.</li>
+</ol>
+
+<h2>What to Send Us for a Recommendation</h2>
+<ul>
+  <li>Screen make and model, deck dimensions and fixing system</li>
+  <li>Material type, feed size and throughput</li>
+  <li>Current panel type, aperture and service life, and how the panels fail</li>
+  <li>Photos of worn panels, if you can</li>
+</ul>
+<p>We manufacture custom screen panels in woven wire, welded wire, rubber and polyurethane to fit any vibrating screen, with lead times of 7–15 working days. Contact our engineering team at contact.contact@screenmesh.org for a recommendation and quote.</p>
+    `.trim(),
+  },
+  {
     slug: "quarry-screen-mesh-aggregate-screen-media-guide",
     title: "Quarry Screen Mesh and Aggregate Screen Media: Choosing the Right Screen for Each Deck",
     date: "2026-11-21",
